@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ankul 👋
 
-<!--
-**pandeynakul/pandeynakul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Java Backend Developer** with experience in RESTful APIs, deployment workflows, and functional programming using Java 8 streams.
 
-Here are some ideas to get you started:
+🔹 My earlier projects were hosted under [lifeforjava](https://github.com/lifeforjava).  
+🔹 Due to losing access to my old mobile number and email, I created this new profile [pandeynakul](https://github.com/pandeynakul) to continue my professional journey.  
+🔹 I have been consistently practicing, building, and documenting backend solutions for several years.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Recruiters and collaborators: Please note that while this is a new GitHub account, my professional experience and contributions span both profiles. I continue to actively share projects, coding challenges, and workflow practices here.
+
+---
+### Skills
+- **Java Backend Development (Advanced)**
+- **Spring Boot Microservices**
+- **RESTful API Design**
+- **Deployment Management**
+- **Docker & Containerization**
+- **Databases:** MySQL, Oracle
+- **Build Tools:** Git, Maven/Gradle
+- **IDE & Workflow:** IntelliJ IDEA
+- **Java 8 Streams & Functional Programming**
+
+
+### Interests
+- Programming challenges (Java, real-world scenarios, cricket-themed)
+- Git workflow integration
+- Documenting practice milestones
