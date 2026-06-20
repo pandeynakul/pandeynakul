@@ -22,6 +22,6 @@ I’m a **Java Backend Developer** with experience in RESTful APIs, deployment w
 
 
 ### Interests
-- Programming challenges (Java, real-world scenarios, cricket-themed)
+- Programming challenges (Java, real-world scenarios)
 - Git workflow integration
 - Documenting practice milestones
