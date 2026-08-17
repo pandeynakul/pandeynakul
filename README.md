@@ -16,7 +16,7 @@ I’m a **Java Backend Developer** with experience in RESTful APIs, deployment w
 - **Deployment Management**
 - **Docker & Containerization**
 - **Databases:** MySQL, Oracle
-- **Build Tools:** Git, Maven/Gradle
+- **Build Tools:** Git, Maven
 - **IDE & Workflow:** IntelliJ IDEA
 - **Java 8/17/21 Streams & Functional Programming**
 
