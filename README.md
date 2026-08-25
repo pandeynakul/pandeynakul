@@ -15,10 +15,11 @@ I’m a **Java Backend Developer** with experience in RESTful APIs, deployment w
 - **RESTful API Design**
 - **Deployment Management**
 - **Docker & Containerization**
-- **Databases:** MySQL, Oracle
+- **Databases:** MySQL, Oracle,postgres
 - **Build Tools:** Git, Maven
 - **IDE & Workflow:** IntelliJ IDEA
 - **Java 8/17/21 Streams & Functional Programming**
+- **AI & Machine Learning Integration: Claude Desktop MCP, Spring AI, Vector Databases (pgvector), Embedding Models
 
 
 ### Interests
