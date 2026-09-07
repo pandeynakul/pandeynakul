@@ -11,7 +11,7 @@ I’m a **Java Backend Developer** with experience in RESTful APIs, deployment w
 ---
 ### Skills
 - **Java Backend Development (Advanced)**
-- **Spring Boot Microservices**
+- **Struts2.0, Spring Boot Microservices**
 - **RESTful API Design**
 - **Deployment Management**
 - **Docker & Containerization**
